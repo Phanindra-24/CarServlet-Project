@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Add Car</title>
+</head>
+
+<body>
+<div class="page">
+   <div class="card">
+      <h2>Add Car</h2>
+
+      <form method="POST" action="add.do">
+
+         <div class="input-group">
+            <input type="number" name="id" required>
+            <label>Car ID</label>
+         </div>
+
+         <div class="input-group">
+            <input type="text" name="brand" required>
+            <label>Car Brand</label>
+         </div>
+
+         <div class="input-group">
+            <input type="text" name="model" required>
+            <label>Model</label>
+         </div>
+
+         <div class="input-group">
+            <input type="number" step="0.01" name="price" required>
+            <label>Price</label>
+         </div>
+
+         <button type="submit">Save Car</button>
+      </form>
+   </div>
+</div>
+</body>
+</html>

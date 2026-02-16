@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Search Car</title>
+
+<style>
+body{
+   height:100vh;
+   display:flex;
+   justify-content:center;
+   align-items:center;
+   background:linear-gradient(120deg,#00c6ff,#0072ff);
+   font-family:Arial;
+}
+.box{
+   background:white;
+   padding:40px;
+   width:400px;
+   border-radius:20px;
+   box-shadow:0 20px 40px rgba(0,0,0,0.25);
+}
+h2{
+   text-align:center;
+   color:#0072ff;
+}
+input,button{
+   width:100%;
+   padding:12px;
+   margin-top:15px;
+   border-radius:10px;
+   border:1px solid #ccc;
+}
+button{
+   background:#0072ff;
+   color:white;
+   border:none;
+}
+button:hover{
+   background:#023e8a;
+}
+</style>
+</head>
+
+<body>
+<div class="box">
+   <h2>🔍 Search Car</h2>
+
+   <form method="POST" action="search.do">
+   <input type="text" name="id" required>
+   <button type="submit">Search</button>
+</form>
+
+</div>
+</body>
+</html>

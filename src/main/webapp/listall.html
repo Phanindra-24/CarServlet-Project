@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Car List</title>
+
+<style>
+/* RESET */
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+/* PAGE */
+body {
+   min-height: 100vh;
+   font-family: "Segoe UI", Arial, sans-serif;
+   background: linear-gradient(180deg, #eef2ff, #f8fafc);
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+/* CARD */
+.container {
+   background: #ffffff;
+   padding: 40px;
+   width: 420px;
+   border-radius: 12px;
+   text-align: center;
+   box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* HEADING */
+h2 {
+   margin-bottom: 25px;
+   color: #1f2937;
+   font-weight: 600;
+}
+
+/* BUTTON */
+input[type="submit"] {
+   padding: 14px 30px;
+   background: #2563eb;
+   color: white;
+   border: none;
+   border-radius: 8px;
+   font-size: 15px;
+   font-weight: 600;
+   cursor: pointer;
+   transition: background 0.2s, box-shadow 0.2s;
+}
+
+/* BUTTON HOVER */
+input[type="submit"]:hover {
+   background: #1d4ed8;
+   box-shadow: 0 8px 20px rgba(37,99,235,0.35);
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+   <h2>Click Below to View All Cars</h2>
+
+   <form method="GET" action="list.do">
+   <input type="submit" value="List All Cars">
+</form>
+
+</div>
+</body>
+</html>

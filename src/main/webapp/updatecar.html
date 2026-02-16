@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Update Car</title>
+
+<style>
+body{
+   background:linear-gradient(135deg,#667eea,#764ba2);
+   height:100vh;
+   display:flex;
+   justify-content:center;
+   align-items:center;
+   font-family:Verdana;
+}
+.card{
+   background:#fff;
+   padding:35px;
+   width:420px;
+   border-radius:15px;
+   box-shadow:0 25px 50px rgba(0,0,0,0.3);
+}
+h2{
+   text-align:center;
+   color:#764ba2;
+}
+input,button{
+   width:100%;
+   padding:12px;
+   margin-top:12px;
+   border-radius:8px;
+}
+button{
+   background:#764ba2;
+   color:white;
+   border:none;
+}
+button:hover{
+   background:#5a189a;
+}
+</style>
+</head>
+
+<body>
+<div class="card">
+   <h2>✏️ Update Car</h2>
+
+   <form action="edit.do" method="get">
+    <input type="number" name="id" placeholder="Enter Car ID" required>
+    <button type="submit">Edit</button>
+</form>
+
+
+</div>
+</body>
+</html>
